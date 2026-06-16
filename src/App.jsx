@@ -3,7 +3,10 @@ import ConfigSection from './components/ConfigSection'
 import FolderPicker from './components/FolderPicker'
 import UploadButton from './components/UploadButton'
 import ProgressBar from './components/ProgressBar'
-import { GITHUB_TOKEN, GITHUB_USERNAME } from './components/config'
+
+const GITHUB_TOKEN = import.meta.env.VITE_GITHUB_TOKEN
+const GITHUB_USERNAME = import.meta.env.VITE_GITHUB_USERNAME
+
 import './App.css'
 
 const BASE = 'https://api.github.com'
