@@ -1,0 +1,24 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --blue:           #2563EB;
+  --blue-light:     #EFF6FF;
+  --blue-mid:       #BFDBFE;
+  --blue-dark:      #1D4ED8;
+  --text-primary:   #0F172A;
+  --text-secondary: #64748B;
+  --text-hint:      #94A3B8;
+  --border:         #E2E8F0;
+  --surface:        #FFFFFF;
+  --bg:             #F8FAFC;
+  --radius:         10px;
+  --radius-lg:      16px;
+  --shadow:         0 1px 3px rgba(0,0,0,0.06);
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+  min-height: 100vh;
+}
